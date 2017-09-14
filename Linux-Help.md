@@ -12,7 +12,7 @@ sudo su - super user
  ## **TO LIST TABLES IN POSTGRES**
  \dl
 
-**##  To exit postgres**
+ ## **TO exit POSTGRES**
  \q
 
 ## ** To test the postgres connection**
