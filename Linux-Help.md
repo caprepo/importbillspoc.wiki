@@ -11,16 +11,20 @@ sudo su - super user
  kill -9 PID
  ## **TO LIST TABLES IN POSTGRES**
  \dl
+
 **##  To exit postgres**
  \q
+
 ## ** To test the postgres connection**
  psql -U postgres -W
 
  sudo -i -u postgres - To change user
+
  psql db_importbills
 
 
 ## ** To Restart the server postgres**
+
  sudo service postgresql restart
 
 ## **To Start and Stop Tomcat**
