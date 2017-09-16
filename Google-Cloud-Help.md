@@ -1,1 +1,15 @@
-console.cloud.google.com
+cloud.google.com
+Go to console
+
+Choose Compute Engine
+Choose the VM instance
+Choose SSH to open a SSH terminal
+
+Go to 
+sudo su -
+cd /var/www/code/importbillspoc
+sudo git pull
+
+Then cd importbillsms
+mvn clean install
+
