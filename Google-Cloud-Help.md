@@ -12,3 +12,7 @@ From $ prompt
 > cd importbillsms
 > mvn clean install
 
+### **To Access visionAPi response through curl command**
+
+curl -X GET 'localhost:8085/visionapi?command=fulltext&path=gs://poc-importbills/airwaybill.png'
+
