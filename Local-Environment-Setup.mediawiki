@@ -33,11 +33,21 @@ Use these steps to setup your local environment
 * Do maven build
 ** Check maven version (make sure mvn.bat is in PATH)
 ** <code>mvn -version </code>
-** From this directory d:\workspace\importbillspoc, run this command: 
+** ImportBillsWeb
+** From this directory d:\workspace\importbillsweb, run this command: 
 ** <code>mvn clean install</code>
 ** The first time, it will download a big set of libraries and dump them into a maven repository
 ** This repository is mentioned in settings.xml as D:\Repo
 ** If everything goes well, the war file will get created in the target directory
+**
+** From this directory d:\workspace\importbillsms, run this command: 
+** <code>mvn clean install</code>
+** The first time, it will download a big set of libraries and dump them into a maven repository
+** This repository is mentioned in settings.xml as D:\Repo
+** If everything goes well, the jar file will get created in the target directory
+Now, you can run this with this command:
+java -DGOOGLE_APPLICATION_CREDENTIALS=D:\workspace\googlecloud\importbillspoc\config\googlecloud\CG-HSBC-PoC-484cfa11e0db.json -Dspring.profiles.active=default -jar ImportBillsService-1.0.jar
+
 ----
 * Do eclipse import
 ** Open eclipse Neon and do base setup
@@ -63,3 +73,11 @@ Use these steps to setup your local environment
 *** The application should get deployed
 *** Test using http://localhost:8080/ImportBillsWeb/
 ----
+
+***Test the microservice
+***On Google cloud machine
+***http://104.197.4.247:8090/importbillservices/invoices
+
+***On localhost
+***http://localhost:8090/importbillservices/invoices
+
