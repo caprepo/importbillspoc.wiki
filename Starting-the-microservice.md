@@ -6,3 +6,8 @@ D:\workspace\googlecloud\importbillspoc\importbillsms\target
 Googlecloud start  
 From directory /var/www/code/importbillsms/target  
 > java -Dspring.profiles.active=googlecloud -jar ImportBillsService-1.0.jar
+
+From directoy /var/www/code/importbillspoc/POCVisionAPIClientLib/target
+> java -jar cloudVisionApi-0.0.1-SNAPSHOT.jar
+
+
