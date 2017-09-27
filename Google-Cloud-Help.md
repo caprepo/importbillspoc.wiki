@@ -16,3 +16,8 @@ From $ prompt
 
 curl -X GET 'localhost:8085/visionapi?command=fulltext&path=gs://poc-importbills/airwaybill.png'
 
+
+**### To get the path of storage bucket**
+
+http://BUCKET_NAME.storage.googleapis.com/OBJECT_NAME
+
