@@ -12,7 +12,7 @@ From $ prompt
 > cd importbillsms  
 > mvn clean install  
 > cd target  
-> This redirects the output to stdout in the same directory. The & indicates background processing  
+This redirects the output to stdout in the same directory. The & indicates background processing  
 > java -jar ImportBillsServices-1.0.jar > stdout &  
 > tail -f stdout  
 
