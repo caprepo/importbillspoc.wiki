@@ -1,3 +1,7 @@
 * To restart tomcat, do this  
-**1. sudo su -
-**2. sudo systemctl restart tomcat
+** sudo su -
+** sudo systemctl restart tomcat
+
+* Tomcat location
+** /opt/tomcat - Tomcat installation
+** /opt/tomcat/webapps - importbillsweb application
