@@ -1,0 +1,3 @@
+To restart tomcat, do this  
+1. sudo su -
+2. sudo systemctl restart tomcat
